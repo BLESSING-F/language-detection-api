@@ -22,10 +22,10 @@ LANGUAGES = [
     "Italian",
     "Kannada",
     "Malayalam",
-    "Portugeese",
+    "Portuguese",
     "Russian",
     "Spanish",
-    "Sweedish",
+    "Swedish",
     "Tamil",
     "Turkish",
 ]
